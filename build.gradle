@@ -1,0 +1,7 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'ru.nosweets.tracker'
+    compileSdk 35
+    defaultConfig { applicationId 'ru.nosweets.tracker'; minSdk 26; targetSdk 34; versionCode 1; versionName '1.0' }
+    signingConfigs { debug { storeFile file('debug.keystore'); storePassword 'android'; keyAlias 'androiddebugkey'; keyPassword 'android' } }
+}
